@@ -60,7 +60,7 @@ jobs:
 
   Test-ppc-Install:
     name: Install on Power
-    runs-on: ubuntu-24.04-ppc64le
+    runs-on: ubuntu-24.04-ppc64le-p10
     strategy:
       fail-fast: false
     steps:
