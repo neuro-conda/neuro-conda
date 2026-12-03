@@ -1,0 +1,150 @@
+name: neuro-conda-2026b
+channels:
+  - conda-forge
+dependencies:
+
+  # (-1) System Dependencies (non-Python)
+  - qt6-main=6.11.*
+  - hdf5=1.14.*
+
+  # (0) System Dependencies (Python)
+  - python=3.14.*
+  - pip
+  - numcodecs=0.17.*
+  - scipy=1.18.*
+  - numpy=2.5.* 
+  - cython=3.3.*
+  - pandas=3.1.*
+
+  # (1) Electrophysiology (LFP + M/EEG)
+  - mne==1.13.*
+  - mne-rsa=1.0.*
+  - mne-nirs=0.7.*
+  - mne-icalabel=0.10.*
+  - mne-connectivity=0.9.*
+  - mne-features=0.3.*
+  - mne-bids-pipeline=1.10.*
+  - mne-bids=0.20.*
+  - mne-ari=0.1.*
+  - mne-microstates=0.3.*
+  - neurokit2=0.3.*
+  - pyprep=0.10.*
+
+  # (3) Neuroimaging
+  - dipy=1.12.*
+  - nilearn=0.14.*
+  - nipype=1.10.*
+
+  # (4) Simulation / Computational neuroscience
+  - brian2=2.11.*
+
+  # (5) File/data formats
+  - pynwb=4.2.*
+  - deid=0.4.*
+  - imageio=2.38.*
+
+  # (6) Tools: Jupyter
+  - jupyter=1.1.*
+  - jupytext=1.19.*
+  - nbstripout=0.9.*
+  - papermill=2.7.*
+  - jupyter-black=0.4.*
+  - jupyter-ruff=0.3.*
+  - jupyterlab-myst=2.7.*
+  - jupyterlab-spreadsheet-editor=0.7.*
+
+  # (7) Tools: Plotting
+  - matplotlib=3.11.*
+  - seaborn=0.13.*
+  - plotly=7.2.*
+  - pypalettes=0.2.*
+  - windrose=2.0.*
+
+  # (7) Tools: Development
+  - bokeh=3.10.*
+  - flake8=7.5.*
+  - pep8-naming=0.15.*
+  - black=26.10.*
+  - ruamel.yaml=0.19.*
+  - ipympl=0.10.*
+  - polars=2.1.*
+  - numexpr=2.14.*
+  - pyriemann=0.12
+  - autoreject=0.5.*
+  - yasa=0.8.*
+  - spectrum=0.10.*
+  - lspopt=1.4.*
+  - pysoundfile=0.14.*
+  - librosa=1.0.*
+  - emd=0.8.*
+  - peakutils=1.3.*
+  - dtw-python=1.9.*
+  - kdepy=1.1.*
+  - transitions=0.9.*
+  - python-statemachine=3.2.*
+  - hmmlearn=0.3.*
+  #- pykalman=0.11.*
+  - derivative=0.6.*
+  - pysindy=2.1.*
+  - openpyxl=3.1.*
+  - vtk=9.7.*
+  - pyvista=0.49.*
+
+
+  - pip:
+      # (1) Electrophysiology (LFP + M/EEG)
+      - eelbrain==0.41.*
+      - fooof==1.1.*
+      - bycycle==1.2.*      
+      - pynapple==0.11.*
+      - invertmeeg==1.4.*; platform_system == "Linux"
+      - alphacsc==0.4.*
+      - nitime==0.12.*; platform_system != "Darwin"
+      - open-ephys-python-tools==1.0.*
+
+      # (2) Electrophysiology (spikes + LFP)
+      - spikeinterface[full]==0.106.*
+      - spikeinterface-gui==0.15.*
+      - neurodsp==2.3.* 
+
+      # (3) Neuroimaging
+      - intensity-normalization==4.0.*
+
+      # (5) File/data formats
+      - nixio==1.5.*
+      - neo==0.14.*
+      - pybids==0.22.*
+      - mat73==0.65
+      - h5py==3.15.* # - tensorflow downgrades it
+      - sbxreader==0.2.*
+
+      # (4) Simulation / Computational neuroscience
+
+      # Tools: Machine Learning
+      - braindecode==2.1.*; platform_system == "Linux"
+      - scikit-learn==1.9.*; platform_system == "Linux"
+      - scikit-learn-intelex==2026.3.*; platform_machine == "x86_64" and platform_system != "Darwin"
+      - torch==2.15.*; platform_system == "Linux"
+      - opencv-python==5.1.*; platform_system == "Linux"
+      - torchvision==0.29.*; platform_system == "Linux"
+      - torchaudio==2.11.*; platform_system == "Linux"
+      - tensorflow==2.22.*; platform_system == "Linux"
+      - tensorflow-datasets==4.9.*; platform_system == "Linux"
+
+      # Tools: Parallelization
+      - esi-acme==2026.6.*
+      - dask==2026.6.*
+
+      # Unsorted      
+      - pytest==9.2.*
+      - ephyviewer==1.8.*
+      - pywavelets==1.10.*
+      - dataconf==4.0.*
+      - scikit-image==0.26.*
+      - marimo==0.26.*
+      - pylabianca==0.3.*
+      - parallel-pandas==0.8.*
+      - python-picard==0.8.*
+      - pyrates==1.2.*
+      - bioread==2025.5.*
+      - hierarch==2.0.*
