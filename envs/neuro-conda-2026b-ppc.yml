@@ -1,0 +1,128 @@
+name: neuro-conda-2026b
+channels:
+  - conda-forge
+dependencies:
+
+  # (-1) System Dependencies (non-Python)
+  - hdf5=2.1.*
+
+  # (0) System Dependencies (Python)
+  - python=3.14.*
+  - pip
+  - numcodecs=0.17.*
+  - scipy=1.18.*
+  - numpy=2.5.*
+  - cython=3.3.*
+  - mpi4py=4.1.*
+  - pandas=3.1.*
+  - opencv=5.1*.
+
+  # (1) Electrophysiology (LFP + M/EEG)
+  - mne-nirs=0.7.*
+  - mne-connectivity=0.9.*
+  - mne-features=0.3.*
+  - mne-ari=0.1.*
+  - mne-microstates=0.3.*
+  - neurokit2=0.3.*
+  - pyprep=0.10.*
+
+  # (3) Neuroimaging
+  - dipy=1.12.*
+  - nilearn=0.14.*
+  - nipype=1.10.*
+
+  # (4) Simulation / Computational neuroscience
+  - brian2=2.11.*
+
+  # (5) File/data formats
+  - pynwb=4.2.*
+  - deid=0.4.*
+  - imageio=2.38.*
+
+  # (6) Tools: Jupyter
+  - jupyter=1.1.*
+  - jupytext=1.19.*
+  - nbstripout=0.9.*
+  - papermill=2.7.*
+  - jupyter-black=0.4.*
+  - jupyter-ruff=0.3.*
+  - jupyterlab-myst=2.7.*
+  - jupyterlab-spreadsheet-editor=0.7.*
+
+  # (7) Tools: Plotting
+  - matplotlib=3.11.*
+  - seaborn=0.13.*
+  - plotly=7.1.*
+  - pypalettes=0.2.*
+  - windrose=2.0.*
+
+  # (6) Tools: Development
+  - bokeh=3.10.*
+  - flake8=7.5.*
+  - pep8-naming=0.15.*
+  - black=26.10.*
+  - ruamel.yaml=0.19.*
+  - ipympl=0.10.*
+  - scikit-learn=1.9.*
+  - scikit-image=0.26.*
+  - numexpr=2.14.*
+  - pyriemann=0.12
+  - autoreject=0.5.*
+  - yasa=0.8.*
+  - spectrum=0.10.*
+  - lspopt=1.4.*
+  - pysoundfile=0.14.*
+  - librosa=1.0.*
+  - emd=0.8.*
+  - peakutils=1.3.*
+  - kdepy=1.1.*
+  - transitions=0.9.*
+  - python-statemachine=3.2.*
+  - hmmlearn=0.3.*
+  - derivative=0.6.*
+  - pysindy=2.1.*
+  - openpyxl=3.1.*
+
+  - pip:
+      - psutils==3.3.*
+
+      # (1) Electrophysiology (LFP + M/EEG)
+      - mne==1.13.*
+      - mne-icalabel==0.10.*
+      - fooof==1.1.*
+      - bycycle==1.2.*
+      - pynapple==0.11.*
+      - alphacsc==0.4.*
+      - nitime==0.12.*; platform_system != "Darwin"
+      - open-ephys-python-tools==1.0.*
+
+      # (2) Electrophysiology (spikes + LFP)
+      - neurodsp==2.3.*
+
+      # (3) Neuroimaging
+      - intensity-normalization==4.0.*
+
+      # (5) File/data formats
+      - nixio==1.5.*
+      - neo==0.14.*
+      - pybids==0.22.*
+      - mat73==0.65.*
+      - sbxreader==0.2.*
+
+      # (4) Simulation / Computational neuroscience
+
+      # Tools: Machine Learning
+      
+      # Tools: Parallelization
+      - esi-acme==2026.6.*
+      - dask==2026.6.*
+
+      # Unsorted
+      - pytest==9.2.*
+      - pywavelets==1.10.*
+      - dataconf==4.0.*
+      - marimo==0.26.*
+      - pylabianca==0.3.*
+      - parallel-pandas==0.8.*
+      - python-picard==0.8.*
+      - pyrates==1.2.*
