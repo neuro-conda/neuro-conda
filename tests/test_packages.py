@@ -61,6 +61,7 @@ def test_imports():
         "scikit-image": "skimage",
         "scikit-learn": "sklearn",
         "scikit-learn-intelex": "sklearnex",
+        "dtw-python": "dtw",
     }
 
     # Split off pip-installed packages since those contain additional
