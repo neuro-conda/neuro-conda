@@ -122,6 +122,5 @@ dependencies:
       - dataconf==4.0.*
       - marimo==0.26.*
       - pylabianca==0.3.*
-      - parallel-pandas==0.8.*
       - python-picard==0.8.*
       - pyrates==1.2.*
